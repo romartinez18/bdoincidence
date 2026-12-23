@@ -2,7 +2,7 @@
 
 **Estado:** Aceptado
 **Fecha:** 2026-12-22  
-**Owner:** Arquitectura de producto
+**Owner:** Arquitectura de producto.
 **Revisores:** equipo de desarrollo.
 
 ## Contexto y fuerzas
@@ -19,7 +19,6 @@ Se define una arquitectura monolitica por capas organizada por los siguientes pa
 - services: servicios que implementan la capa de negocio.
 - constants: definición de constantes.
 - repositories: capa de repositorios para la gestión de la base de datos.
-- adapters: interfaces que definen los contratos de la capa de negocio.
 
 ## Alternativas consideradas
 

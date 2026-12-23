@@ -32,10 +32,10 @@ mvn test
 
 Con Spring Boot en ejecución:
 
-- Swagger UI: <http://localhost:8080/swagger-ui/index.html>
-- OpenAPI JSON: <http://localhost:8080/v3/api-docs>
+- Swagger UI: <http://localhost:8080/api/swagger-ui/index.html>
+- OpenAPI JSON: <http://localhost:8080/api/v3/api-docs>
 
-La API de usuarios documentada expone:
+La API de incidencias documentada expone:
 
-- `POST /rooms/1/users`: crea un usuario y devuelve `201 Created` con el ID.
+- `POST /incidencias`: lista todas las incidencias
 - `GET /rooms/1/users/{id}`: obtiene un usuario de la sala 1.
