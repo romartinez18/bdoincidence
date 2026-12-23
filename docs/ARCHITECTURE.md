@@ -37,5 +37,6 @@ Con Spring Boot en ejecución:
 
 La API de incidencias documentada expone:
 
-- `POST /incidencias`: lista todas las incidencias
-- `GET /rooms/1/users/{id}`: obtiene un usuario de la sala 1.
+- `GET /incidencias`: lista todas las incidencias creadas. Se pueden filtrar por los estados: ABIERTA, EN_CURSO, CERRADA
+- `POST /incidencias`: crea una incidencia y devuelve `201 Created` con el ID.
+- `PATCH /incidencias/{id}/estado`: cambia el estado de una incidencia y devuelve `200 Ok` cuando se cambio el estado, `409 Conflict` cuando se intenta cambiar el estado de una incidencia CERRADA y `404 Not Found` cuando se intenta cambiar el estado de una incidencia que no existe.

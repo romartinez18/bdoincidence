@@ -134,7 +134,7 @@ En Windows:
 mvnw.cmd spring-boot:run
 ```
 
-La aplicación estará disponible en:
+La aplicación frontend estará disponible en:
 
 ```text
 http://localhost:8080/api
@@ -145,6 +145,13 @@ Comprobar el estado:
 ```text
 http://localhost:8080/api/actuator/health
 ```
+
+La url de la UI swagger está en:
+
+```text
+http://localhost:8080/api/swagger-ui/index.html
+```
+
 
 ## 8. Ejecución con Docker Compose
 

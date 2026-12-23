@@ -1,0 +1,66 @@
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background: #244b78;
+    color: white;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    background: #f5f6f8;
+}
+
+main {
+    max-width: 1200px;
+    margin: auto;
+}
+
+h1 {
+    color: #333;
+}
+
+.filtros {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+select {
+    padding: 9px 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#estadoServicio {
+    margin: 15px 0;
+    color: #287a40;
+}
+
+#mensajeError {
+    color: #b42318;
+    margin: 12px 0;
+}
+
+@media (max-width: 768px) {
+    .filtros {
+        flex-wrap: wrap;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+}
