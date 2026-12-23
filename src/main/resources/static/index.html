@@ -15,6 +15,67 @@
 
         <div id="mensajeError" role="alert"></div>
 		
+		<section class="formulario">
+			<h2>Nueva incidencia</h2>
+
+			<form id="formIncidencia">
+
+				<div class="formulario-fila formulario-controles">
+					
+					<div class="campo campo-titulo">
+						<label for="titulo">Título *</label>
+						<input
+							type="text"
+							id="titulo"
+							name="titulo"
+							maxlength="100"
+							required
+							placeholder="Título de la incidencia">
+					</div>
+					
+					<div class="campo">
+						<label for="prioridad">Prioridad *</label>
+						<select id="prioridad" name="prioridad" required>
+							<option value="BAJA">Baja</option>
+							<option value="MEDIA" selected>Media</option>
+							<option value="ALTA">Alta</option>
+						</select>
+					</div>
+
+					<div class="campo campo-usuario">
+						<label for="usuarioAsignadoId">Usuario asignado</label>
+						<select id="usuarioAsignadoId" name="usuarioAsignadoId">
+							<option value="">Sin asignar</option>
+						</select>
+					</div>
+
+				</div>
+				
+				
+				<div class="formulario-fila">
+				
+					<div class="campo campo-descripcion">
+						<label for="descripcion">Descripción</label>
+						<textarea
+							id="descripcion"
+							name="descripcion"
+							rows="2"
+							placeholder="Describe el problema..."></textarea>
+					</div>
+					
+					<div class="campo campo-boton">
+						<button type="submit" id="btnCrearIncidencia">
+							Crear incidencia
+						</button>
+					</div>
+					
+				</div>
+
+				<div id="mensajeFormulario" role="status" aria-live="polite"></div>
+
+			</form>
+		</section>
+
 		<section class="filtros">
             <label for="filtroEstado">Filtrar por estado:</label>
 
