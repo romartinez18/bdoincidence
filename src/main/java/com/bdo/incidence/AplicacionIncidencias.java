@@ -2,11 +2,13 @@ package com.bdo.incidence;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.transaction.annotation.EnableTransactionManagement;
 
 @SpringBootApplication
-public class MainBDOIncidences {
+@EnableTransactionManagement
+public class AplicacionIncidencias {
 
     public static void main(String[] args) {
-        SpringApplication.run(MainBDOIncidences.class, args);
+        SpringApplication.run(AplicacionIncidencias.class, args);
     }
 }

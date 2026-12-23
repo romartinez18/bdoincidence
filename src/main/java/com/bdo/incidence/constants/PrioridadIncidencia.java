@@ -1,13 +1,13 @@
 package com.bdo.incidence.constants;
 
-public enum PRIORIDAD_INCIDENCIA {  
+public enum PrioridadIncidencia {  
     BAJA("BAJA"),
     MEDIA("MEDIA"),
     ALTA("ALTA");
     
     private final String value;
 
-    PRIORIDAD_INCIDENCIA(final String value) {
+    PrioridadIncidencia(final String value) {
         this.value = value;
     }
 

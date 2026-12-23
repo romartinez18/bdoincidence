@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.GetMapping;
 
 @RestController
 @RequestMapping(path = "/usuarios")
-public class UserController {
+public class UsuarioController {
     
     @GetMapping("/{id}")
     public String getUser(@PathVariable("id") long id) {

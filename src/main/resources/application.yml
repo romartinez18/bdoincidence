@@ -8,10 +8,10 @@ spring:
     name: bdo-incidence
     
   datasource:
-    url: jdbc:h2:mem:incidencedb;DB_CLOSE_DELAY=-1
+    url: ${DB_URL:jdbc:h2:mem:incidencedb;DB_CLOSE_DELAY=-1}
     driver-class-name: org.h2.Driver
-    username: sa
-    password:
+    username: ${DB_USERNAME:sa}
+    password: ${DB_PASSWORD:}
     
   jpa:
     hibernate:

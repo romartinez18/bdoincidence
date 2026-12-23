@@ -1,0 +1,19 @@
+name: bdo-test
+services:
+
+  app:
+    image: maven:3.9.16-eclipse-temurin-17
+    working_dir: /workspace
+    command: ["mvn", "clean", "spring-boot:run"]
+    ports:
+      - "8080:8080"
+    environment:
+      DB_URL: jdbc:h2:mem:incidencedb;DB_CLOSE_DELAY=-1
+      DB_USERNAME: sa
+      DB_PASSWORD: 
+    volumes:
+      - ..:/workspace
+      - maven_cache:/root/.m2
+
+volumes:
+  maven_cache:

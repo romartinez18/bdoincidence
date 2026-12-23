@@ -1,13 +1,13 @@
 package com.bdo.incidence.constants;
 
-public enum ESTADO_INCIDENCIA {
+public enum EstadoIncidencia {
     ABIERTA("ABIERTA"),
     EN_CURSO("EN_CURSO"),
     CERRADA("CERRADA");
     
     private final String value;
 
-    ESTADO_INCIDENCIA(final String value) {
+    EstadoIncidencia(final String value) {
         this.value = value;
     }
     
